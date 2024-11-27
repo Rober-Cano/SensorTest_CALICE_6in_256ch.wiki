@@ -10,3 +10,4 @@ Usamos el labVIEW versión 2019, pero no hay drivers para 2019, por lo que elegi
 
 
 
+
